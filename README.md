@@ -43,7 +43,7 @@ Assicurati che `fortune-mod` sia installato sul tuo sistema:
 Clona il repository ed esegui `make install`:
 
 ```bash
-git clone https://github.com/exedre/fortune-mod-cassandra.git
+git clone https://github.com/progettowinstonsmith/fortune-cassandra.git
 cd fortune-mod-cassandra
 sudo make install
 ```
