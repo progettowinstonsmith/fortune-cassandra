@@ -1,10 +1,10 @@
 [
   {
-    "quote": "Le organizzazioni dei consumatori (poco) e quelle per la difesa dei diritti civili si stanno muovendo per contrastare in qualche modo le azioni di lobbying volte all'emanazione di leggi sempre più paradossali per la difesa delle varie forme di proprietà intellettuale.Il loro fine ultimo dovrebbe probabilmente essere quello di non contrastare particolari proposte di legge, ma fare lobbying per convincere i rappresentanti politici ed i legislatori che la difesa dei diritti dei loro elettori sarebbe, a lungo termine, la posizione per loro più redditizia (oltre che moralmente più difendibile).",
+    "quote": "Le organizzazioni dei consumatori (poco) e quelle per la difesa dei diritti civili si stanno muovendo per contrastare in qualche modo le azioni di lobbying volte all'emanazione di leggi sempre più paradossali per la difesa delle varie forme di proprietà intellettuale. Il loro fine ultimo dovrebbe probabilmente essere quello di non contrastare particolari proposte di legge, ma fare lobbying per convincere i rappresentanti politici ed i legislatori che la difesa dei diritti dei loro elettori sarebbe, a lungo termine, la posizione per loro più redditizia (oltre che moralmente più difendibile).",
     "author": "Marco Calamari, \"Cassandra Crossing n. 0 - Le origini di Cassandra / Economia della scarsità o dell'abbondanza\""
   },
   {
-    "quote": "Abbondanti finanziamenti, anche dell'Unione Europea (soldi delle nostre tasse) hanno contribuito alla ricerca e lo sviluppo in questo campo. TCPA ed i suoi figli rappresenta il primo risultato realizzabile su scala industriale, perché completo in tutte le sue parti.Non voglio qui ripetere dettagli tecnici che sono abbondantemente reperibili in Rete con una semplice ricerca.",
+    "quote": "Abbondanti finanziamenti, anche dell'Unione Europea (soldi delle nostre tasse) hanno contribuito alla ricerca e lo sviluppo in questo campo. TCPA ed i suoi figli rappresenta il primo risultato realizzabile su scala industriale, perché completo in tutte le sue parti. Non voglio qui ripetere dettagli tecnici che sono abbondantemente reperibili in Rete con una semplice ricerca.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 1 - Punta su Cassandra Crossing il treno TCPA/Palladium\""
   },
   {
@@ -28,7 +28,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 9 - Privacy e olio di serpente\""
   },
   {
-    "quote": "Provo quindi a farlo su un argomento molto importante (almeno per me): la difesa della privacy in Rete.Si conferma un dato fondamentale: per poter mantenere la privacy occorre che i fornitori dei servizi (connettività, posta, hosting, gaming etc.) forniscano servizi che la possiedano come caratteristica qualificante, cosa che nella pratica nessun fornitore attualmente fa.",
+    "quote": "Provo quindi a farlo su un argomento molto importante (almeno per me): la difesa della privacy in Rete. Si conferma un dato fondamentale: per poter mantenere la privacy occorre che i fornitori dei servizi (connettività, posta, hosting, gaming etc.) forniscano servizi che la possiedano come caratteristica qualificante, cosa che nella pratica nessun fornitore attualmente fa.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 12 - Compriamoci la privacy\""
   },
   {
@@ -84,7 +84,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 26 - Tor c'è\""
   },
   {
-    "quote": "L'embedding di funzionalità nascoste, invasive e talora lesive della privacy e della libera circolazione delle informazioni dovrebbe essere reso obbligatoriamente documentato per l'utente finale, sia per garantire la libertà di scelta che per prevenire gli inevitabili e già in parecchi casi realizzatisi abusi.Solo in questo modo si potrebbero lasciare le leggi del mercato libere di agire contro chi considera i clienti come nemici, e preferisce spendere miliardi per ingessare un mercato piuttosto che cogliere le opportunità che un nuovo modello di business potrebbe offrire.",
+    "quote": "L'embedding di funzionalità nascoste, invasive e talora lesive della privacy e della libera circolazione delle informazioni dovrebbe essere reso obbligatoriamente documentato per l'utente finale, sia per garantire la libertà di scelta che per prevenire gli inevitabili e già in parecchi casi realizzatisi abusi. Solo in questo modo si potrebbero lasciare le leggi del mercato libere di agire contro chi considera i clienti come nemici, e preferisce spendere miliardi per ingessare un mercato piuttosto che cogliere le opportunità che un nuovo modello di business potrebbe offrire.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 28 - DRM e trasparenza\""
   },
   {
@@ -272,7 +272,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 82 - Un DRM dal volto umano\""
   },
   {
-    "quote": "Che il passaggio da computer trasparenti a computer \"opachi\" sia un enorme e dimostrato pericolo per la privacy è cosa nota ed esposta \"ad nauseam\", non c'è quindi scopo e neppure speranza nel ribadire il concetto.Proviamo però ad estrapolarlo; oggi molti oggetti di uso comune incorporano computer, ovviamente i PC ma anche cellulari, ricevitori satellitari, televisioni, videoregistratori, carte di credito, e questo è un problema.",
+    "quote": "Che il passaggio da computer trasparenti a computer \"opachi\" sia un enorme e dimostrato pericolo per la privacy è cosa nota ed esposta \"ad nauseam\", non c'è quindi scopo e neppure speranza nel ribadire il concetto. Proviamo però ad estrapolarlo; oggi molti oggetti di uso comune incorporano computer, ovviamente i PC ma anche cellulari, ricevitori satellitari, televisioni, videoregistratori, carte di credito, e questo è un problema.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 83 - Da Apple II al computer pervasivo\""
   },
   {
@@ -340,7 +340,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 100 - Tor, lezioni di server 5\""
   },
   {
-    "quote": "La rete Tor, analogamente alle reti peer-to-peer, richiede molta banda per funzionare, anzi, da un certo punto di vista si potrebbe dire che è essa stessa un meccanismo di condivisione della banda.Come ormai molti sapranno infatti, quando si apre una connessione attraverso la rete Tor, il vostro client utilizza tre router in successione, l'ultimo dei quali, detto exit router, si collega alla destinazione per vostro conto. L'IP che viene eventualmente registrato dal server di destinazione è quindi sempre quello del router di uscita.",
+    "quote": "La rete Tor, analogamente alle reti peer-to-peer, richiede molta banda per funzionare, anzi, da un certo punto di vista si potrebbe dire che è essa stessa un meccanismo di condivisione della banda. Come ormai molti sapranno infatti, quando si apre una connessione attraverso la rete Tor, il vostro client utilizza tre router in successione, l'ultimo dei quali, detto exit router, si collega alla destinazione per vostro conto. L'IP che viene eventualmente registrato dal server di destinazione è quindi sempre quello del router di uscita.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 101 - Tor: lezioni di guida 6\""
   },
   {
@@ -380,7 +380,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 110 - Intrappolati nelle reti sociali\""
   },
   {
-    "quote": "Uno dei file nella directory principale dovrà essere la homepage; nel prosieguo ipotizzeremo che si chiami \"index.html\".Un consiglio: non cominciate ad inserire un grosso sito e neppure un sito che si chiami come quello che alla fine vorrete inserire.",
+    "quote": "Uno dei file nella directory principale dovrà essere la homepage; nel prosieguo ipotizzeremo che si chiami \"index.html\". Un consiglio: non cominciate ad inserire un grosso sito e neppure un sito che si chiami come quello che alla fine vorrete inserire.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 111 - Freenet: lezione di editoria 4\""
   },
   {
@@ -640,7 +640,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 186 - L'Internet senza Rete\""
   },
   {
-    "quote": "E' il momento di tirare le somme: niente di nuovo sotto il sole, ma pane per i denti di Cassandra perché il trend è sempre quello, e la marcia dei tecnofili e del popolo geek punta in una bruttissima direzione, apparentemente senza esitazione alcuna.Cassandra infatti vede non un oggetto elegante e funzionale, ma solo gente contenta di pagare per essere privata di una parte della propria libertà.",
+    "quote": "E' il momento di tirare le somme: niente di nuovo sotto il sole, ma pane per i denti di Cassandra perché il trend è sempre quello, e la marcia dei tecnofili e del popolo geek punta in una bruttissima direzione, apparentemente senza esitazione alcuna. Cassandra infatti vede non un oggetto elegante e funzionale, ma solo gente contenta di pagare per essere privata di una parte della propria libertà.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 187 - iPad, iEgg, iWall\""
   },
   {
@@ -820,7 +820,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 237 - Spiccioli di Cassandra/ Il ritorno del coniglio mannaro\""
   },
   {
-    "quote": "No, c'è qualcosa di peggio da farvi notare.Cos'altro è l'accettare robot col potere legale di uccidere se non un altro, enorme, estremo passo proprio nella direzione del tecnocontrollo?",
+    "quote": "No, c'è qualcosa di peggio da farvi notare. Cos'altro è l'accettare robot col potere legale di uccidere se non un altro, enorme, estremo passo proprio nella direzione del tecnocontrollo?",
     "author": "Marco Calamari, \"Cassandra Crossing n. 238 - Terminati!\""
   },
   {
@@ -888,7 +888,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 257 - Benvenuti nel mondo di domani\""
   },
   {
-    "quote": "E' una distribuzione live dotata di un completo set strumenti per la privacy che permettono connessioni sicure a web, IM e simili.Si distingue da altre distribuzioni simili per l'utilizzo di \"chaffing\", cioè di generazione di traffico Internet fittizio per mimetizzare quello reale, e di network mesh diretta per comunicare con altre installazioni di ParanoidLinux via wireless e condividere le connessioni ad Internet.",
+    "quote": "E' una distribuzione live dotata di un completo set strumenti per la privacy che permettono connessioni sicure a web, IM e simili. Si distingue da altre distribuzioni simili per l'utilizzo di \"chaffing\", cioè di generazione di traffico Internet fittizio per mimetizzare quello reale, e di network mesh diretta per comunicare con altre installazioni di ParanoidLinux via wireless e condividere le connessioni ad Internet.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 258 - Paranoid Linux e il Piccolo Fratello\""
   },
   {
@@ -900,7 +900,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 260 - Lampi: Il Grande Brevetto\""
   },
   {
-    "quote": "Ora la speranza di Cassandra è quella di aver suscitato prima una sana ilarità, seguita subito dopo da un'ancora più sana perplessità.\"Ma sarà vero?\" La domanda giusta invece è: \"Ma lo vogliono fare davvero?\".",
+    "quote": "Ora la speranza di Cassandra è quella di aver suscitato prima una sana ilarità, seguita subito dopo da un'ancora più sana perplessità.\" Ma sarà vero?\" La domanda giusta invece è: \"Ma lo vogliono fare davvero?\".",
     "author": "Marco Calamari, \"Cassandra Crossing n. 262 - Dall'Occhio della Mente al buco in fronte\""
   },
   {
@@ -948,7 +948,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 275 - Chi ci crediamo di essere?\""
   },
   {
-    "quote": "Capita che un politico del partito opposto finisca in un piccolo scandalo sessuale, e che durante una trasmissione venga aggredito e preso per i fondelli dal nostro Lui, ovviamente incarnato in Waldo.Successo immediato: il proprietario della rete televisiva subito inserisce Waldo nei dibattiti politici, e Waldo fa polpette di candidati sempre più importanti, prima sorpresi ed impreparati, poi anche se preparati, ragionevoli ed argomentanti.",
+    "quote": "Capita che un politico del partito opposto finisca in un piccolo scandalo sessuale, e che durante una trasmissione venga aggredito e preso per i fondelli dal nostro Lui, ovviamente incarnato in Waldo. Successo immediato: il proprietario della rete televisiva subito inserisce Waldo nei dibattiti politici, e Waldo fa polpette di candidati sempre più importanti, prima sorpresi ed impreparati, poi anche se preparati, ragionevoli ed argomentanti.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 276 - Gli elettori sognano politici elettrici?\""
   },
   {
@@ -972,7 +972,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 281 - La propaganda come pericolo per la Rete\""
   },
   {
-    "quote": "Mi permetta di esprimerLe, per quello che vale ma in maniera sincera, e non formale o di convenienza, tutta la mia solidarietà.Dovendo limitarmi ad esporre le mie opinioni (altri devono indagare e decidere nel merito) ritengo che nei Suoi confronti siano state violate tutte le regole di comportamento che in Rete, per disciplina condivisa ed accettata, sono dovute a chiunque, e che siano stati compiuti nei suoi confronti numerosi ed odiosi reati.",
+    "quote": "Mi permetta di esprimerLe, per quello che vale ma in maniera sincera, e non formale o di convenienza, tutta la mia solidarietà. Dovendo limitarmi ad esporre le mie opinioni (altri devono indagare e decidere nel merito) ritengo che nei Suoi confronti siano state violate tutte le regole di comportamento che in Rete, per disciplina condivisa ed accettata, sono dovute a chiunque, e che siano stati compiuti nei suoi confronti numerosi ed odiosi reati.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 282 - Cara Presidente\""
   },
   {
@@ -1008,7 +1008,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 290 - Snowden, un battito d'ali\""
   },
   {
-    "quote": "Perché? Perché è solo un trascurabile dettaglio di un gioco enormemente più grande.Si tratta infatti dell'ennesimo atto di una ben riuscita opera di disinformazione, in parte voluta ed in parte involontaria, messa in atto ai danni dei privati cittadini di tutto il mondo ed in particolare di quelli identificati dalla definizione di \"Popolo della Rete\".",
+    "quote": "Perché? Perché è solo un trascurabile dettaglio di un gioco enormemente più grande. Si tratta infatti dell'ennesimo atto di una ben riuscita opera di disinformazione, in parte voluta ed in parte involontaria, messa in atto ai danni dei privati cittadini di tutto il mondo ed in particolare di quelli identificati dalla definizione di \"Popolo della Rete\".",
     "author": "Marco Calamari, \"Cassandra Crossing n. 291 - Lampi: Barack, Angela e i Ladri di Pisa\""
   },
   {
@@ -1016,11 +1016,11 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 292 - Datagate, GlobaLeaks, OHM2013: se non ora, quando?\""
   },
   {
-    "quote": "Poiché di questa pratica punitiva si è parlato per anni, prima in Francia e negli Stati Uniti, forse i nostri legislatori l'hanno presa sul serio, e forse i cittadini italiani delle Rete si sono veramente spaventati.Senza un valido motivo però. Hanno infatti trascurato diversi punti fondamentali.",
+    "quote": "Poiché di questa pratica punitiva si è parlato per anni, prima in Francia e negli Stati Uniti, forse i nostri legislatori l'hanno presa sul serio, e forse i cittadini italiani delle Rete si sono veramente spaventati. Senza un valido motivo però. Hanno infatti trascurato diversi punti fondamentali.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 293 - AGCOM: sconfitta travestita da vittoria\""
   },
   {
-    "quote": "Ma il fatto principale rimane: viviamo nel dopo Apocalisse.Come Noè appena uscito dall'arca, Cassandra ha finalmente potuto gettare una lunga occhiata al panorama lasciato dal diluvio. E come lei, hanno potuto farlo la maggior parte degli abitanti di questo Pianeta che non desiderino restare ciechi.",
+    "quote": "Ma il fatto principale rimane: viviamo nel dopo Apocalisse. Come Noè appena uscito dall'arca, Cassandra ha finalmente potuto gettare una lunga occhiata al panorama lasciato dal diluvio. E come lei, hanno potuto farlo la maggior parte degli abitanti di questo Pianeta che non desiderino restare ciechi.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 294 - La vita dopo l'Apocalisse\""
   },
   {
@@ -1036,7 +1036,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 297 - Schegge di Cassandra/ OHM2013: Wireless 3G appeso ad un filo?\""
   },
   {
-    "quote": "Si accennava al fatto che il modello di sicurezza dei vari provider tra loro era di totale trust, cioè che non esisteva alcuna sicurezza.L'infrastruttura di rete non si ferma però all'antenna della cella a cui il vostro cellulare è collegato.",
+    "quote": "Si accennava al fatto che il modello di sicurezza dei vari provider tra loro era di totale trust, cioè che non esisteva alcuna sicurezza. L'infrastruttura di rete non si ferma però all'antenna della cella a cui il vostro cellulare è collegato.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 298 - Schegge di Cassandra/ OHM2013: SIM ovvero Spie Insicure e Manipolabili\""
   },
   {
@@ -1048,7 +1048,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 300 - Spiccioli di Cassandra/ Ben ritrovato, Richard\""
   },
   {
-    "quote": "Per essere un Piccolo Grande Fratello in questi casi basta molto poco, e chi si trova a dover usare la Rete di questi paesi, magari avvicinandosi ad essa per la prima volta, può correre rischi piuttosto gravi. Il mondo è infatti pieno di individui ed ancor più di aziende disposte a vendere tecnologie e consulenze a chiunque e per qualsiasi scopo.Cosa possono fare quindi coloro che in queste condizioni si trovano?",
+    "quote": "Per essere un Piccolo Grande Fratello in questi casi basta molto poco, e chi si trova a dover usare la Rete di questi paesi, magari avvicinandosi ad essa per la prima volta, può correre rischi piuttosto gravi. Il mondo è infatti pieno di individui ed ancor più di aziende disposte a vendere tecnologie e consulenze a chiunque e per qualsiasi scopo. Cosa possono fare quindi coloro che in queste condizioni si trovano?",
     "author": "Marco Calamari, \"Cassandra Crossing n. 301 - Schegge di Cassandra/ OHM2013: Access! Now!\""
   },
   {
@@ -1080,7 +1080,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 309 - Lampi: Povere, inutili telecamere\""
   },
   {
-    "quote": "Dati i numerosi articoli apparsi sui media, basta riassumere che Alan Turing creò le basi dell'informatica moderna, domandandosi cosa dovesse essere un computer e definendo il modello matematico della Macchina di Turing, dimostrando che essa poteva eseguire qualunque calcolo algoritmico. Sull'altrettanto famoso ma più semplice da enunciare \"Test di Turing\" relativo all'I.A. non c'è bisogno di soffermarsi, e nemmeno sui suoi contributi alla crittologia.",
+    "quote": "Dati i numerosi articoli apparsi sui media, basta riassumere che Alan Turing creò le basi dell'informatica moderna, domandandosi cosa dovesse essere un computer e definendo il modello matematico della Macchina di Turing, dimostrando che essa poteva eseguire qualunque calcolo algoritmico. Sull'altrettanto famoso ma più semplice da enunciare \"Test di Turing\" relativo all'I. A. non c'è bisogno di soffermarsi, e nemmeno sui suoi contributi alla crittologia.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 310 - La grazia della Regina\""
   },
   {
@@ -1100,7 +1100,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 315 - L'insostenibile inaffidabilità del Cloud\""
   },
   {
-    "quote": "Forse il primo maggio 2013, giorno in cui Edward Snowden lasciò la sua casa negli Stati Uniti ed iniziò il suo esilio autoimposto, espatriando dalle Hawaii ad Hong Kong?Quest'ultima data sembra a Cassandra la più significativa, pur non essendo, come tante cose in questo \"affaire\", completamente certa.",
+    "quote": "Forse il primo maggio 2013, giorno in cui Edward Snowden lasciò la sua casa negli Stati Uniti ed iniziò il suo esilio autoimposto, espatriando dalle Hawaii ad Hong Kong? Quest'ultima data sembra a Cassandra la più significativa, pur non essendo, come tante cose in questo \"affaire\", completamente certa.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 316 - Anno 1 d.D.\""
   },
   {
@@ -1124,15 +1124,15 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 321 - La Storia Futura inizia oggi\""
   },
   {
-    "quote": "Magari potremmo dare un contentino ai pochi che, come Cassandra, sono seriamente preoccupati delle schedature di massa, garantendo la realizzazione di banche dati \"supersicure\" e contenerti solo \"metadati\" di DNA: i metadati consentirebbero di identificare un assassino, ma ad esempio non ai datori di lavoro ed alle compagnie di assicurazioni di identificare malattie genetiche prima della firma di un contratto.Quale è la vostra opinione?",
+    "quote": "Magari potremmo dare un contentino ai pochi che, come Cassandra, sono seriamente preoccupati delle schedature di massa, garantendo la realizzazione di banche dati \"supersicure\" e contenerti solo \"metadati\" di DNA: i metadati consentirebbero di identificare un assassino, ma ad esempio non ai datori di lavoro ed alle compagnie di assicurazioni di identificare malattie genetiche prima della firma di un contratto. Quale è la vostra opinione?",
     "author": "Marco Calamari, \"Cassandra Crossing n. 322 - 18mila DNA per un assassino\""
   },
   {
-    "quote": "Chi volesse i dettagli del ben documentato articolo potrà approfondirli, ma a Cassandra preme semplificare e riassumere.Un chipset è l'insieme di circuiti integrati che insieme alla CPU sono i componenti attivi che permettono ai fabbricanti di pc o laptop di progettare e costruire un nuovo modello.",
+    "quote": "Chi volesse i dettagli del ben documentato articolo potrà approfondirli, ma a Cassandra preme semplificare e riassumere. Un chipset è l'insieme di circuiti integrati che insieme alla CPU sono i componenti attivi che permettono ai fabbricanti di pc o laptop di progettare e costruire un nuovo modello.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 323 - Lampi: Il Signore dei laptop\""
   },
   {
-    "quote": "Il fatto di durare pochi secondi lo rende irrintracciabile (perché non triangolabile) anche dal punto di vista radio.Un fantasma che infetta le SmartTV, insomma. Cosa può fare il software proveniente dall'etere? Più o meno tutto, ma la cosa più originale sarebbe se infettasse la vostra rete locale e tutti i vostri gadget... dall'interno, propagandosi poi anche via Internet per buon peso.",
+    "quote": "Il fatto di durare pochi secondi lo rende irrintracciabile (perché non triangolabile) anche dal punto di vista radio. Un fantasma che infetta le SmartTV, insomma. Cosa può fare il software proveniente dall'etere? Più o meno tutto, ma la cosa più originale sarebbe se infettasse la vostra rete locale e tutti i vostri gadget... dall'interno, propagandosi poi anche via Internet per buon peso.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 325 - Dall'etere ad Ethernet\""
   },
   {
@@ -1140,7 +1140,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 326 - Navi nella Rete, navi alla deriva\""
   },
   {
-    "quote": "Nella sua trentennale esperienza con il suddetto Ente, Cassandra ha vissuto episodi fantozziani, ma si deve dare atto che negli ultimi anni INPS ha compiuto uno dei più grossi sforzi di informatizzazione dei servizi al cittadino mai visti in Italia.Per i servizi forniti via web si potrebbe anche aggiungere \"con successo\".",
+    "quote": "Nella sua trentennale esperienza con il suddetto Ente, Cassandra ha vissuto episodi fantozziani, ma si deve dare atto che negli ultimi anni INPS ha compiuto uno dei più grossi sforzi di informatizzazione dei servizi al cittadino mai visti in Italia. Per i servizi forniti via web si potrebbe anche aggiungere \"con successo\".",
     "author": "Marco Calamari, \"Cassandra Crossing n. 329 - Lampi: L'INPS e la piccola PEC perduta\""
   },
   {
@@ -1148,11 +1148,11 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 333 - Spiccioli di Cassandra/ La saggezza dell'innocenza\""
   },
   {
-    "quote": "Le Pbox sono state le figlie di un'epoca ormai passata, in cui alcune persone volevano una difesa \"forte\" della loro privacy in Rete, e talvolta anche aiutare gli altri ad averla.Questo avveniva nella Rete di oltre 10 anni fa.",
+    "quote": "Le Pbox sono state le figlie di un'epoca ormai passata, in cui alcune persone volevano una difesa \"forte\" della loro privacy in Rete, e talvolta anche aiutare gli altri ad averla. Questo avveniva nella Rete di oltre 10 anni fa.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 335 - Una nuvola in scatola\""
   },
   {
-    "quote": "Cassandra è stupefatta che un sito di questa importanza sia stato ristrutturato senza tenere minimamente conto di questo.Spero che Banca d'Italia voglia tener conto di questa segnalazione, e prendere i relativi provvedimenti.",
+    "quote": "Cassandra è stupefatta che un sito di questa importanza sia stato ristrutturato senza tenere minimamente conto di questo. Spero che Banca d'Italia voglia tener conto di questa segnalazione, e prendere i relativi provvedimenti.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 336 - Lampi: Uno strappo nella Rete\""
   },
   {
@@ -1192,7 +1192,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 345 - Il nostro futuro trasparente\""
   },
   {
-    "quote": "L'attenzione di Cassandra è stata attratta da quello che è passato in TV (le testate giornalistiche stavolta si sono comportate meno peggio).Della sfrenata ricerca (non caccia) dei maledetti hacker. Dotti tuttologi denunciavano che erano stati gli hacker, e che comunque se non lo erano stati lo sarebbero stati la prossima volta perché \"tutto è hackerabile\" (interessante concetto, scaturito probabilmente per caso come nella storiella della scimmia che batte sulla macchina da scrivere).",
+    "quote": "L'attenzione di Cassandra è stata attratta da quello che è passato in TV (le testate giornalistiche stavolta si sono comportate meno peggio). Della sfrenata ricerca (non caccia) dei maledetti hacker. Dotti tuttologi denunciavano che erano stati gli hacker, e che comunque se non lo erano stati lo sarebbero stati la prossima volta perché \"tutto è hackerabile\" (interessante concetto, scaturito probabilmente per caso come nella storiella della scimmia che batte sulla macchina da scrivere).",
     "author": "Marco Calamari, \"Cassandra Crossing n. 346 - Maledetti Hacker reloaded\""
   },
   {
@@ -1204,7 +1204,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 348 - L'informatica secondo Terminator\""
   },
   {
-    "quote": "Questo atto, facendo il minimo danno sociale possibile ed assicurandogli (almeno per adesso) la sopravvivenza, ha portato alla luce quello che viene compiuto nelle zone più buie della Rete (e, tanto per chiarire, non parliamo del Deep Web di Silkroad ma dei captatori dell'NSA).Ha offerto ai normali cittadini di stati a democrazia \"enunciata\", due rari gioielli: cognizione e conoscenza.",
+    "quote": "Questo atto, facendo il minimo danno sociale possibile ed assicurandogli (almeno per adesso) la sopravvivenza, ha portato alla luce quello che viene compiuto nelle zone più buie della Rete (e, tanto per chiarire, non parliamo del Deep Web di Silkroad ma dei captatori dell'NSA). Ha offerto ai normali cittadini di stati a democrazia \"enunciata\", due rari gioielli: cognizione e conoscenza.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 349 - Unsung heroes\""
   },
   {
@@ -1228,7 +1228,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 354 - PremoBox: Privacy Box, Torbox ed oltre\""
   },
   {
-    "quote": "Cassandra può avere una sua opinione in merito, ma non conoscendo nulla dello specifico evento e della soluzione distribuita si limita a dire che se la patch è stata distribuita in questo modo (o con uno equivalente) la nuova superficie di attacco \"postale\" è stata chiusa, e nessun nuovo \"vettore di attacco\" è stato creato.In caso contrario, distribuendo la patch per posta, si è offerta una nuova opportunità di creare nuovi ed economici vettori di attacco, facilitando moltissimo la vita ai cracker che volessero sfruttare gli exploit di bug nel software delle autovetture di FCA.",
+    "quote": "Cassandra può avere una sua opinione in merito, ma non conoscendo nulla dello specifico evento e della soluzione distribuita si limita a dire che se la patch è stata distribuita in questo modo (o con uno equivalente) la nuova superficie di attacco \"postale\" è stata chiusa, e nessun nuovo \"vettore di attacco\" è stato creato. In caso contrario, distribuendo la patch per posta, si è offerta una nuova opportunità di creare nuovi ed economici vettori di attacco, facilitando moltissimo la vita ai cracker che volessero sfruttare gli exploit di bug nel software delle autovetture di FCA.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 355 - La sicurezza secondo Marchionne\""
   },
   {
@@ -1236,7 +1236,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 356 - Lampi: Stallman 3 --- Automotive 0\""
   },
   {
-    "quote": "Scartiamo subito (almeno per ora) TCNext e CypherShed, che sono iniziative che non hanno ancora rilasciato (e forse non lo faranno mai) un'applicazione stabile.Scartiamo, per motivi diversi, il curioso GostCrypt, il cui tratto distintivo è aver sostituito qua e là agli algoritmi occidentali (NSA, IBM etc) i corrispondenti algoritmi russi.",
+    "quote": "Scartiamo subito (almeno per ora) TCNext e CypherShed, che sono iniziative che non hanno ancora rilasciato (e forse non lo faranno mai) un'applicazione stabile. Scartiamo, per motivi diversi, il curioso GostCrypt, il cui tratto distintivo è aver sostituito qua e là agli algoritmi occidentali (NSA, IBM etc) i corrispondenti algoritmi russi.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 357 - Dopo Truecrypt\""
   },
   {
@@ -1252,7 +1252,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 360 - Star Wa(r)s\""
   },
   {
-    "quote": "Per questo andrebbe celebrato, invece di relegarlo in fondo alle notiziole scientifiche delle sole riviste di divulgazione.E veniamo al sentimentale, perché da Cassandra c'è sempre da aspettarselo.",
+    "quote": "Per questo andrebbe celebrato, invece di relegarlo in fondo alle notiziole scientifiche delle sole riviste di divulgazione. E veniamo al sentimentale, perché da Cassandra c'è sempre da aspettarselo.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 362 - Pinne d'argento e getti ardenti\""
   },
   {
@@ -1260,7 +1260,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 363 - Lampi: Ian Murdock ci ha lasciati\""
   },
   {
-    "quote": "Ed esattamente come quest'ultimo, si tratta di una sostanziale menzogna, usate per nascondere lo stesso secondo fine: il potenziamento del tecnocontrollo.Ma torniamo per un attimo alla cronaca, per cercare di capire come questo sta accadendo.",
+    "quote": "Ed esattamente come quest'ultimo, si tratta di una sostanziale menzogna, usate per nascondere lo stesso secondo fine: il potenziamento del tecnocontrollo. Ma torniamo per un attimo alla cronaca, per cercare di capire come questo sta accadendo.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 364 - Contanti e Contenti II\""
   },
   {
@@ -1284,7 +1284,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 372 - Lampi: 372/ SPID, un dibattito è indispensabile\""
   },
   {
-    "quote": "Già, Skynet, che è diventato un po' l'archetipo per prendere per i fondelli le Cassandre di turno.Beh, il fatto che non ci sia tanto da scherzare sul pericolo che una vera intelligenza artificiale possa rappresentare comincia ad essere preso sul serio.Perché pericolo? Perché chi guida i processi di sviluppo delle nuove tecnologie sono, come è normale che sia, i militari, la grande industria ed, in ultima analisi, i capitali.Quanto sopra non è una polemica politica od una prosa buonista, è semplicemente la migliore descrizione sintetica e disincantata che la povera Cassandra riesce a fare.",
+    "quote": "Già, Skynet, che è diventato un po' l'archetipo per prendere per i fondelli le Cassandre di turno. Beh, il fatto che non ci sia tanto da scherzare sul pericolo che una vera intelligenza artificiale possa rappresentare comincia ad essere preso sul serio. Perché pericolo? Perché chi guida i processi di sviluppo delle nuove tecnologie sono, come è normale che sia, i militari, la grande industria ed, in ultima analisi, i capitali. Quanto sopra non è una polemica politica od una prosa buonista, è semplicemente la migliore descrizione sintetica e disincantata che la povera Cassandra riesce a fare.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 373 - L'alba di Skynet\""
   },
   {
@@ -1364,7 +1364,7 @@
     "author": "Marco Calamari, \"Cassandra Crossing n. 399 - Non linkate, copiate\""
   },
   {
-    "quote": "Certamente dal punto di vista della sicurezza Enti di Controllo e Legislatori saranno doverosamente parte diligente e paternamente severa di questo nuovo mondo, che vedranno altrettanto bisognoso di normazione come quelli della sicurezza del lavoro e dell'edilizia.Cassandra stavolta non azzarda profezie, ma si limita a sperare.",
+    "quote": "Certamente dal punto di vista della sicurezza Enti di Controllo e Legislatori saranno doverosamente parte diligente e paternamente severa di questo nuovo mondo, che vedranno altrettanto bisognoso di normazione come quelli della sicurezza del lavoro e dell'edilizia. Cassandra stavolta non azzarda profezie, ma si limita a sperare.",
     "author": "Marco Calamari, \"Cassandra Crossing n. 400 - Tommaso Campanella 4.0\""
   },
   {

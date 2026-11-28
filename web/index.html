@@ -135,6 +135,10 @@
     }
 
     .quote-content {
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+      hyphens: auto;
+      text-wrap: pretty;
       font-size: 1.85rem;
       line-height: 1.7;
       color: #f0f6fc;
@@ -221,6 +225,10 @@
         padding: 2.25rem 1.5rem;
       }
       .quote-content {
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+      hyphens: auto;
+      text-wrap: pretty;
         font-size: 1.45rem;
         line-height: 1.6;
       }
@@ -268,7 +276,7 @@
 
     async function loadFortunes() {
       try {
-        const response = await fetch('fortunes.json');
+        const response = await fetch('fortunes.json?v=' + Date.now());
         fortunesCache = await response.json();
         showRandomFortune();
       } catch (err) {
