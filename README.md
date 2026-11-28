@@ -4,6 +4,13 @@ Una collezione di aforismi, riflessioni e profezie tratti dalla storica rubrica 
 
 ---
 
+## 🌐 Live Web Fortune
+
+È possibile consultare l'oracolo online e visualizzare una riflessione casuale ad ogni visita:
+👉 **[https://www.winstonsmith.org/fortune/](https://www.winstonsmith.org/fortune/)**
+
+---
+
 ## 📖 Descrizione
 
 Da oltre vent'anni, *Cassandra Crossing* analizza l'evoluzione della Rete, le battaglie per la privacy, la crittografia, i pericoli del tecnocontrollo, il software libero e la società digitale.
