@@ -171,6 +171,56 @@
       margin-top: 2rem;
     }
 
+    .rating {
+      margin-top: 1.25rem;
+      text-align: center;
+    }
+
+    .rating-label {
+      color: var(--text-muted);
+      font: 0.8rem 'Fira Code', monospace;
+      margin-bottom: 0.8rem;
+    }
+
+    .rating-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .rating-button {
+      min-width: 7rem;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .rating-button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-glow);
+    }
+
+    .rating-button:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+      transform: none;
+    }
+
+    .rating-status,
+    .rating-notice {
+      min-height: 1.4rem;
+      margin-top: 0.75rem;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+
+    .rating-notice {
+      margin: 0.5rem auto 0;
+      max-width: 42rem;
+      color: var(--text-dim);
+      font-size: 0.72rem;
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -254,6 +304,16 @@
       <div class="quote-author" id="quote-author">-- Marco Calamari</div>
     </div>
 
+    <section class="rating" id="rating-panel" aria-label="Valuta la citazione" hidden>
+      <p class="rating-label">Questa citazione ti è piaciuta?</p>
+      <div class="rating-actions">
+        <button class="btn rating-button" id="vote-up" type="button" aria-label="Mi piace" disabled>👍</button>
+        <button class="btn rating-button" id="vote-down" type="button" aria-label="Non mi piace" disabled>👎</button>
+      </div>
+      <p class="rating-status" id="rating-status" role="status" aria-live="polite"></p>
+      <p class="rating-notice">I voti sono conteggi aggregati e non verificano un voto per persona. Per limitare gli abusi, l’indirizzo di rete e un segnale minimo del browser sono trasformati in indicatori temporanei, separati dai voti, e cancellati alla scadenza.</p>
+    </section>
+
     <div class="actions">
       <button class="btn" id="next-btn" onclick="nextFortune()">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
@@ -273,6 +333,72 @@
 
   <script>
     let fortunesCache = [];
+    let activePollItems = new Set();
+    let currentQuoteKey = null;
+    let pollAvailable = false;
+    const pollApi = 'https://dashboard.winstonsmith.org/api/v1';
+
+    function normalizeQuotePart(value) {
+      return String(value || '').replace(/\s+/gu, ' ').trim();
+    }
+
+    async function quoteKey(item) {
+      const attribution = normalizeQuotePart(item.author).replace(/^--\s*/u, '');
+      const source = `${normalizeQuotePart(item.quote)}\n${attribution}`;
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(source));
+      return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('').slice(0, 24);
+    }
+
+    async function loadPoll() {
+      const status = document.getElementById('rating-status');
+      try {
+        const response = await fetch(`${pollApi}/public/polls/cassandra-fortunes`, { credentials: 'omit' });
+        if (!response.ok) throw new Error('poll unavailable');
+        const poll = await response.json();
+        if (poll.status !== 'open' || poll.poll_type !== 'thumbs_up_down') throw new Error('poll closed');
+        activePollItems = new Set(poll.items.map(item => item.item_key));
+        pollAvailable = true;
+        document.getElementById('rating-panel').hidden = false;
+        await updateRatingForCurrentQuote();
+      } catch (_error) {
+        status.textContent = 'Valutazioni non disponibili in questo momento.';
+      }
+    }
+
+    async function updateRatingForCurrentQuote(item = null) {
+      const quote = item || fortunesCache.find(entry => entry._key === currentQuoteKey);
+      const buttons = [document.getElementById('vote-up'), document.getElementById('vote-down')];
+      if (!quote || !pollAvailable) {
+        buttons.forEach(button => { button.disabled = true; button.setAttribute('aria-pressed', 'false'); });
+        return;
+      }
+      quote._key = quote._key || await quoteKey(quote);
+      currentQuoteKey = quote._key;
+      const available = activePollItems.has(currentQuoteKey);
+      buttons.forEach(button => { button.disabled = !available; button.setAttribute('aria-pressed', 'false'); });
+      document.getElementById('rating-status').textContent = available ? '' : 'Valutazione non disponibile per questa citazione.';
+    }
+
+    async function sendRating(direction) {
+      const status = document.getElementById('rating-status');
+      const buttons = [document.getElementById('vote-up'), document.getElementById('vote-down')];
+      if (!currentQuoteKey || !pollAvailable) return;
+      buttons.forEach(button => { button.disabled = true; });
+      status.textContent = 'Invio della valutazione…';
+      try {
+        const response = await fetch(`${pollApi}/poll/cassandra-fortunes/vote`, {
+          method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ item_key: currentQuoteKey, direction })
+        });
+        if (response.status === 429) throw new Error('Hai raggiunto il limite temporaneo. Riprova più tardi.');
+        if (!response.ok) throw new Error('Non è stato possibile registrare la valutazione.');
+        status.textContent = 'Grazie. La valutazione è stata aggiunta al conteggio aggregato.';
+        document.getElementById(direction === 'up' ? 'vote-up' : 'vote-down').setAttribute('aria-pressed', 'true');
+      } catch (error) {
+        status.textContent = error instanceof Error ? error.message : 'Errore durante l’invio.';
+        buttons.forEach(button => { button.disabled = !activePollItems.has(currentQuoteKey); });
+      }
+    }
 
     async function loadFortunes() {
       try {
@@ -291,6 +417,7 @@
       const item = fortunesCache[idx];
       document.getElementById('quote-text').innerText = item.quote;
       document.getElementById('quote-author').innerText = item.author.startsWith('--') ? item.author : '-- ' + item.author;
+      void updateRatingForCurrentQuote(item);
     }
 
     function nextFortune() {
@@ -299,6 +426,9 @@
 
     // Inizializza al caricamento
     loadFortunes();
+    document.getElementById('vote-up').addEventListener('click', () => void sendRating('up'));
+    document.getElementById('vote-down').addEventListener('click', () => void sendRating('down'));
+    void loadPoll();
   </script>
 </body>
 </html>
